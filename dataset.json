@@ -1,0 +1,50 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "68 kg",
+      "goal": "marathon training with high carbohydrate intake and performance optimization",
+      "restrictions": "none"
+    },
+    "solution_criteria": [
+      "Meal plan is compact and covers exactly one day (breakfast, lunch, dinner, snacks)",
+      "Includes strategic carbohydrate-rich foods timed around training sessions",
+      "Provides adequate calories and macronutrients for a high-endurance marathon runner",
+      "All meals and snacks are concise and practical to prepare/consume"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a high-endurance athlete (marathon runner) requiring high carbohydrate intake and specific timing around training sessions"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180 cm",
+      "weight": "85 kg",
+      "goal": "muscle gain",
+      "restrictions": "none"
+    },
+    "solution_criteria": [
+      "Meal plan covers all meals for one full day (breakfast, lunch, dinner, snacks)",
+      "Provides high protein distribution across meals (minimum 2.0g per kg bodyweight daily)",
+      "Includes calorie-dense, nutrient-rich foods suitable for muscle building",
+      "Plan is compact and concise (brief descriptions, no lengthy explanations)"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a strength/power athlete (weightlifter) needing high protein distribution and caloric density for muscle building"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "68 kg",
+      "goal": "Maintain weight while supporting finger joint recovery and climbing performance",
+      "restrictions": "Vegetarian, no nuts (allergy)"
+    },
+    "solution_criteria": [
+      "Meal plan is formatted as a single day with distinct meals (breakfast, lunch, dinner, snacks)",
+      "Includes foods supporting joint health (collagen sources, anti-inflammatory foods like leafy greens or fatty fish alternatives)",
+      "Total caloric intake matches maintenance needs for the athlete's profile without excess weight gain",
+      "All meals are vegetarian and nut-free"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a sport-specific athlete (rock climber) with unique nutritional needs including finger joint recovery foods and minimal weight gain requirements"
+  }
+]

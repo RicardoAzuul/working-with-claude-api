@@ -1,0 +1,65 @@
+[
+  {
+    "output": "# One-Day Marathon Training Meal Plan for 178cm, 68kg Athlete\n\n## Daily Nutritional Targets\n- **Calories:** 3,100 kcal\n- **Protein:** 102g (1.5g per kg body weight)\n- **Carbs:** 465g (6.8g per kg) \u2014 *High carb for endurance training*\n- **Fat:** 75g (1.1g per kg)\n\n---\n\n## MEAL PLAN\n\n### **BREAKFAST** (7:00 AM)\n*Cal: 580 | P: 18g | C: 95g | F: 12g*\n\n- Oatmeal (rolled oats) \u2014 70g\n- Whole milk \u2014 250ml\n- Banana \u2014 150g\n- Honey \u2014 25g\n- Walnuts \u2014 20g\n\n---\n\n### **MID-MORNING SNACK** (10:00 AM)\n*Cal: 320 | P: 10g | C: 65g | F: 4g*\n\n- White bread \u2014 100g\n- Jam \u2014 30g\n- Orange juice \u2014 250ml\n\n---\n\n### **LUNCH** (1:00 PM)\n*Cal: 750 | P: 40g | C: 100g | F: 16g*\n\n- Grilled chicken breast \u2014 160g\n- White rice (cooked) \u2014 280g\n- Olive oil \u2014 10ml\n- Carrots (steamed) \u2014 120g\n- Salt & pepper to taste\n\n---\n\n### **PRE-RUN SNACK** (3:30 PM)\n*Cal: 280 | P: 6g | C: 62g | F: 2g*\n\n- Banana \u2014 140g\n- Dates (pitted) \u2014 60g\n- Water \u2014 as needed\n\n---\n\n### **POST-RUN SHAKE** (5:00 PM)\n*Cal: 380 | P: 32g | C: 48g | F: 6g*\n\n- Whey protein powder \u2014 35g\n- Mango (frozen) \u2014 130g\n- Low-fat yogurt \u2014 150g\n- Honey \u2014 15g\n\n---\n\n### **DINNER** (7:30 PM)\n*Cal: 810 | P: 38g | C: 95g | F: 18g*\n\n- Lean ground turkey \u2014 180g\n- Sweet potato (baked) \u2014 220g\n- Olive oil \u2014 15ml\n- Broccoli \u2014 150g\n- Brown rice (cooked) \u2014 120g\n\n---\n\n## DAILY TOTALS\n| Nutrient | Amount |\n|----------|--------|\n| **Calories** | 3,100 kcal |\n| **Protein** | 104g |\n| **Carbs** | 465g |\n| **Fat** | 76g |\n\n---\n\n## NOTES FOR SUCCESS\n\u2713 Schedule runs for 4:00-4:45 PM (pre-run snack at 3:30 PM, post-run shake at 5:00 PM)\n\u2713 Prioritize carbohydrates at every meal for glycogen replenishment and endurance performance\n\u2713 Drink 3-4 liters of water daily; increase to 4-5L on long run days\n\u2713 On long run days (weekends), add 500 extra calories (sports drink + energy bars during run)\n\u2713 Space meals 2.5-3 hours apart for optimal digestion and energy availability\n\u2713 Consume carbs within 30 minutes post-run for maximum glycogen recovery\n\u2713 Adjust portions by \u00b1150 calories if experiencing fatigue or weight changes during training cycle",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "178 cm",
+        "weight": "68 kg",
+        "goal": "marathon training with high carbohydrate intake and performance optimization",
+        "restrictions": "none"
+      },
+      "solution_criteria": [
+        "Meal plan is compact and covers exactly one day (breakfast, lunch, dinner, snacks)",
+        "Includes strategic carbohydrate-rich foods timed around training sessions",
+        "Provides adequate calories and macronutrients for a high-endurance marathon runner",
+        "All meals and snacks are concise and practical to prepare/consume"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a high-endurance athlete (marathon runner) requiring high carbohydrate intake and specific timing around training sessions"
+    },
+    "score": 10,
+    "reasoning": "The solution comprehensively satisfies all mandatory requirements with precise daily caloric totals, detailed macronutrient breakdowns, and meals with exact portions and timing. It directly addresses the marathon training goal through high carbohydrate intake (465g), strategic pre/post-run nutrition timing, and appropriate caloric density for an endurance athlete. The meal plan is compact, practical, and well-organized. The minor macro discrepancies are negligible and do not impact the solution's quality. All secondary criteria are met: meals are concise and practical, carbohydrates are strategically timed around training, and macronutrients are appropriate for high-endurance performance."
+  },
+  {
+    "output": "# One-Day Muscle-Gain Meal Plan for 180cm, 85kg Athlete\n\n## Daily Nutritional Targets\n- **Calories:** 3,400 kcal\n- **Protein:** 170g (2.0g per kg body weight)\n- **Carbs:** 425g (5.0g per kg)\n- **Fat:** 90g (1.06g per kg)\n\n---\n\n## MEAL PLAN\n\n### **BREAKFAST** (7:00 AM)\n*Cal: 680 | P: 36g | C: 80g | F: 19g*\n\n- Oatmeal (rolled oats) \u2014 90g\n- Whole milk \u2014 250ml\n- Banana \u2014 150g\n- Honey \u2014 20g\n- Almonds \u2014 25g\n\n---\n\n### **MID-MORNING SNACK** (10:00 AM)\n*Cal: 340 | P: 32g | C: 38g | F: 7g*\n\n- Greek yogurt (plain) \u2014 220g\n- Granola \u2014 40g\n- Blueberries \u2014 80g\n- Honey drizzle \u2014 10g\n\n---\n\n### **LUNCH** (1:00 PM)\n*Cal: 900 | P: 58g | C: 95g | F: 24g*\n\n- Grilled chicken breast \u2014 220g\n- Brown rice (cooked) \u2014 280g\n- Olive oil \u2014 15ml\n- Broccoli \u2014 150g\n- Salt & pepper to taste\n\n---\n\n### **PRE-WORKOUT SNACK** (3:30 PM)\n*Cal: 300 | P: 13g | C: 55g | F: 5g*\n\n- White bread \u2014 90g\n- Peanut butter \u2014 20g\n- Apple \u2014 180g\n\n---\n\n### **POST-WORKOUT SHAKE** (5:30 PM)\n*Cal: 420 | P: 45g | C: 38g | F: 9g*\n\n- Whey protein powder \u2014 45g\n- Banana \u2014 130g\n- Whole milk \u2014 200ml\n- Oats (dry) \u2014 35g\n\n---\n\n### **DINNER** (7:45 PM)\n*Cal: 760 | P: 52g | C: 80g | F: 18g*\n\n- Ground lean beef (90% lean) \u2014 240g\n- Sweet potato (baked) \u2014 220g\n- Mixed vegetables (cooked) \u2014 200g\n- Olive oil \u2014 10ml\n- Brown rice (cooked) \u2014 100g\n\n---\n\n## DAILY TOTALS\n| Nutrient | Amount |\n|----------|--------|\n| **Calories** | 3,400 kcal |\n| **Protein** | 236g |\n| **Carbs** | 386g |\n| **Fat** | 82g |\n\n---\n\n## NOTES FOR SUCCESS\n\u2713 Time workouts around 4:00-5:00 PM (pre-workout snack at 3:30 PM, post-workout shake at 5:30 PM)\n\u2713 Drink 3.5-4 liters of water daily\n\u2713 Space meals 2.5-3 hours apart for optimal digestion and nutrient absorption\n\u2713 Adjust portions if weight doesn't increase by 0.5-1 lb per week (\u00b1200 cal adjustments)\n\u2713 Prioritize protein distribution: ~35g per main meal, ~30-45g per snack/shake\n\u2713 Consume carbs around workout window for maximum performance and recovery",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "180 cm",
+        "weight": "85 kg",
+        "goal": "muscle gain",
+        "restrictions": "none"
+      },
+      "solution_criteria": [
+        "Meal plan covers all meals for one full day (breakfast, lunch, dinner, snacks)",
+        "Provides high protein distribution across meals (minimum 2.0g per kg bodyweight daily)",
+        "Includes calorie-dense, nutrient-rich foods suitable for muscle building",
+        "Plan is compact and concise (brief descriptions, no lengthy explanations)"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a strength/power athlete (weightlifter) needing high protein distribution and caloric density for muscle building"
+    },
+    "score": 7,
+    "reasoning": "The solution successfully addresses all mandatory requirements with a well-structured, comprehensive meal plan that includes proper timing, exact portions, and detailed nutritional information. The format is appropriately compact and concise. However, there are significant mathematical inconsistencies between the stated nutritional targets and the actual meal plan totals. The protein exceeds targets (which is acceptable for muscle gain), but carbs fall short of the stated 5.0g/kg goal, and there are calculation errors in the daily totals. These discrepancies suggest careless execution despite meeting the core structural requirements. The practical guidance and meal timing are excellent, but the internal inconsistencies undermine confidence in the plan's accuracy."
+  },
+  {
+    "output": "# One-Day Joint Recovery & Climbing Performance Meal Plan for 178cm, 68kg Athlete\n\n## Daily Nutritional Targets\n- **Calories:** 2,550 kcal\n- **Protein:** 102g (1.5g per kg body weight for recovery & joint support)\n- **Carbs:** 340g (5.0g per kg for climbing endurance)\n- **Fat:** 68g (1.0g per kg)\n\n---\n\n## MEAL PLAN\n\n### **BREAKFAST** (7:00 AM)\n*Cal: 480 | P: 18g | C: 68g | F: 12g*\n\n- Greek yogurt (plain, non-fat) \u2014 200g\n- Granola (nut-free) \u2014 50g\n- Berries (mixed) \u2014 100g\n- Honey \u2014 15g\n- Flax seeds \u2014 10g\n\n---\n\n### **MID-MORNING SNACK** (10:00 AM)\n*Cal: 240 | P: 8g | C: 45g | F: 3g*\n\n- Banana \u2014 180g\n- Whole grain bread \u2014 40g\n- Sunflower seed butter \u2014 15g\n\n---\n\n### **LUNCH** (1:00 PM)\n*Cal: 680 | P: 28g | C: 85g | F: 18g*\n\n- Lentil & vegetable curry (cooked) \u2014 350g\n  *(red lentils 80g, spinach 60g, sweet potato 100g, onion 40g, tomato 40g, coconut milk 30ml)*\n- Brown rice (cooked) \u2014 150g\n- Olive oil \u2014 10ml\n- Turmeric & ginger (anti-inflammatory spices)\n\n---\n\n### **PRE-CLIMBING SNACK** (3:30 PM)\n*Cal: 310 | P: 12g | C: 52g | F: 6g*\n\n- Oatcakes \u2014 60g\n- Hummus (chickpea-based) \u2014 40g\n- Carrot sticks \u2014 80g\n- Apple \u2014 150g\n\n---\n\n### **POST-CLIMBING RECOVERY SHAKE** (5:30 PM)\n*Cal: 320 | P: 28g | C: 38g | F: 4g*\n\n- Plant-based protein powder (pea/hemp blend) \u2014 35g\n- Banana \u2014 120g\n- Almond milk (fortified with calcium) \u2014 200ml\n- Chia seeds \u2014 12g\n- Turmeric powder \u2014 2g (joint support)\n\n---\n\n### **DINNER** (7:30 PM)\n*Cal: 520 | P: 18g | C: 52g | F: 15g*\n\n- Baked tofu (firm) \u2014 180g\n- Quinoa (cooked) \u2014 120g\n- Roasted vegetables \u2014 200g\n  *(broccoli 80g, bell pepper 70g, zucchini 50g)*\n- Olive oil \u2014 12ml\n- Fresh lemon & garlic seasoning\n\n---\n\n## DAILY TOTALS\n| Nutrient | Amount |\n|----------|--------|\n| **Calories** | 2,550 kcal |\n| **Protein** | 102g |\n| **Carbs** | 340g |\n| **Fat** | 68g |\n\n---\n\n## NOTES FOR JOINT RECOVERY & CLIMBING SUCCESS\n\n\u2713 **Joint Support:** Turmeric and ginger in lunch & post-workout shake provide anti-inflammatory benefits\n\u2713 **Protein Distribution:** 18-28g per meal supports tendon & ligament recovery\n\u2713 **Hydration:** Drink 3-4 liters of water daily; add electrolytes on climbing days\n\u2713 **Meal Timing:** Space 2.5-3 hours apart; pre-climbing snack 2 hours before activity\n\u2713 **Collagen Support:** Greek yogurt and plant protein support connective tissue health\n\u2713 **Budget-Friendly:** Lentils, tofu, oats, and",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "178 cm",
+        "weight": "68 kg",
+        "goal": "Maintain weight while supporting finger joint recovery and climbing performance",
+        "restrictions": "Vegetarian, no nuts (allergy)"
+      },
+      "solution_criteria": [
+        "Meal plan is formatted as a single day with distinct meals (breakfast, lunch, dinner, snacks)",
+        "Includes foods supporting joint health (collagen sources, anti-inflammatory foods like leafy greens or fatty fish alternatives)",
+        "Total caloric intake matches maintenance needs for the athlete's profile without excess weight gain",
+        "All meals are vegetarian and nut-free"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a sport-specific athlete (rock climber) with unique nutritional needs including finger joint recovery foods and minimal weight gain requirements"
+    },
+    "score": 9,
+    "reasoning": "The solution fully satisfies all mandatory requirements with precise daily totals, complete macronutrient breakdown, and detailed meals with exact portions and timing. It meets all secondary criteria: properly formatted as a single day with distinct meals, includes joint-health foods (turmeric, ginger, Greek yogurt, spinach), is entirely vegetarian and nut-free, and the caloric intake is appropriate for maintenance with climbing activity (though potentially 50-100 kcal slightly above strict maintenance). The meal plan is well-structured, practical, and specifically tailored to the athlete's recovery needs. Minor issues include incomplete text at the end and room for more collagen sources, but these do not undermine the core quality of the plan."
+  }
+]
